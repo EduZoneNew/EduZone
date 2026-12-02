@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>تسجيل الدخول | EduZone</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    
+</head>
+
+<body>
+
+    <div class="auth-container">
+
+        <div class="auth-card">
+
+            <a href="index.html" class="auth-logo">
+                Edu<span>Zone</span>
+            </a>
+
+            <h1>مرحباً بعودتك!</h1>
+
+            <p class="auth-description">
+                سجّل دخولك لمواصلة رحلتك التعليمية.
+            </p>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="loginEmail">البريد الإلكتروني</label>
+
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        placeholder="أدخل بريدك الإلكتروني"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword">كلمة المرور</label>
+                   <div class="password-wrapper">
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        placeholder="أدخل كلمة المرور"
+                        required
+                    >
+                    <button type="button"
+                    class="toggle-password"
+                    data-target="loginPassword"
+                    aria-label="إظهار كلمة المرور">👁
+                </button>
+                    </div>
+                </div>
+
+                <div class="auth-options">
+
+                    <label class="remember-option">
+                        <input type="checkbox" id="rememberMe">
+                        تذكرني
+                    </label>
+
+                    <a href="#" id="forgotPassword">
+                        نسيت كلمة المرور؟
+                    </a>
+
+                </div>
+
+                <button type="submit" class="auth-button">
+                    تسجيل الدخول
+                </button>
+
+                <p id="loginMessage" class="auth-message"></p>
+
+            </form>
+
+            <div class="auth-switch">
+                ليس لديك حساب؟
+                <a href="register.html">أنشئ حساباً جديداً</a>
+            </div>
+
+            <a href="index.html" class="back-home">
+                العودة إلى الصفحة الرئيسية
+            </a>
+
+        </div>
+
+    </div>
+
+    <script src=" ../js/main.js"></script>
+
+</body>
+</html>
