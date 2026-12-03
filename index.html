@@ -1,12 +1,450 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="refresh" content="0; url=html/index.html">
-    <title>EduZone</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="EduZone منصة تعليمية إلكترونية لتعلم المهارات والدورات المختلفة.">
+
+    <title>EduZone | منصة التعليم الإلكتروني</title>
+
+    <link rel="stylesheet" href="../css/style.css">
 </head>
+
 <body>
-    <a href="html/index.html">الدخول إلى EduZone</a>
+
+    <!-- شريط التنقل -->
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                Edu<span>Zone</span>
+                <small>منصة التعلم الذكي</small>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">الرئيسية</a>
+                <a href="#courses">الدورات</a>
+                <a href="#features">مميزاتنا</a>
+                <a href="#about">من نحن</a>
+                <a href="#contact">تواصل معنا</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-btn" aria-label="تغيير المظهر">
+                    ◐
+                </button>
+
+                <a href="login.html" class="login-link">
+                    تسجيل الدخول
+                </a>
+
+                <a href="register.html" class="register-btn">
+                    إنشاء حساب
+                </a>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- القسم الرئيسي -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <span class="hero-label">
+                        ✦ مرحبًا بك في عالم المعرفة
+                    </span>
+
+                    <h1>
+                        تعلم اليوم،
+                        <span>وابنِ مستقبلك غدًا</span>
+                    </h1>
+
+                    <p>
+                        اكتشف مجموعة متنوعة من الدورات التعليمية،
+                        وطور مهاراتك، وابدأ رحلتك نحو النجاح
+                        مع منصة تعليمية تجمع المعرفة والتكنولوجيا.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#courses" class="primary-btn">
+                            استكشف الدورات ←
+                        </a>
+
+                        <a href="register.html" class="secondary-btn">
+                            ابدأ التعلم مجانًا
+                        </a>
+
+                    </div>
+
+                    <div class="hero-note">
+                        <span>✓</span>
+                        تعلم في أي وقت ومن أي مكان
+                    </div>
+
+                </div>
+
+
+                <div class="hero-visual">
+
+                    <div class="visual-circle"></div>
+
+                    <div class="learning-card">
+
+                        <div class="book-symbol">📚</div>
+
+                        <h3>رحلتك التعليمية تبدأ هنا</h3>
+
+                        <p>اكتشف مهارات جديدة كل يوم</p>
+
+                        <div class="progress-info">
+                            <span>رحلة النجاح</span>
+                            <strong>85%</strong>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div></div>
+                        </div>
+
+                    </div>
+
+                    <div class="floating-card card-top">
+                        🎓 تعلم وطور مهاراتك
+                    </div>
+
+                    <div class="floating-card card-bottom">
+                        ⭐ المعرفة تصنع الفرق
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- الإحصائيات -->
+        <section class="stats-section">
+
+            <div class="container stats-grid">
+
+                <div class="stat-box">
+                    <strong>+20</strong>
+                    <span>دورة تعليمية</span>
+                </div>
+
+                <div class="stat-box">
+                    <strong>+500</strong>
+                    <span>طالب مستفيد</span>
+                </div>
+
+                <div class="stat-box">
+                    <strong>+15</strong>
+                    <span>مدرس متخصص</span>
+                </div>
+
+                <div class="stat-box">
+                    <strong>+10</strong>
+                    <span>مجال تعليمي</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- قسم الدورات -->
+        <section class="courses-section section-padding" id="courses">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">تعلم واكتشف</span>
+
+                    <h2>اكتشف دوراتنا التعليمية</h2>
+
+                    <p>
+                        اختر المجال الذي يناسب اهتماماتك
+                        وابدأ بتطوير قدراتك.
+                    </p>
+
+                </div>
+
+
+                <!-- البحث -->
+                <div class="course-search">
+
+                    <input
+                        type="search"
+                        id="courseSearch"
+                        placeholder="ابحث عن دورة تعليمية..."
+                    >
+
+                    <span>⌕</span>
+
+                </div>
+
+
+                <!-- تصنيفات الدورات -->
+                <div class="filter-buttons">
+
+                    <button class="filter-btn active" data-category="all">
+                        الكل
+                    </button>
+
+                    <button class="filter-btn" data-category="programming">
+                        البرمجة
+                    </button>
+
+                    <button class="filter-btn" data-category="design">
+                        التصميم
+                    </button>
+
+                    <button class="filter-btn" data-category="business">
+                        الإدارة
+                    </button>
+
+                    <button class="filter-btn" data-category="technology">
+                        التكنولوجيا
+                    </button>
+
+                </div>
+
+
+                <!-- بطاقات الدورات -->
+                <div class="courses-grid" id="coursesGrid">
+                </div>
+
+                <p class="no-results" id="noResults" hidden>
+                    عذرًا، لم يتم العثور على دورة مطابقة لبحثك.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- المميزات -->
+        <section class="features-section section-padding" id="features">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">لماذا EduZone؟</span>
+
+                    <h2>تعلم بطريقة أفضل</h2>
+
+                    <p>
+                        نوفر لك بيئة تعليمية تساعدك على تحقيق أهدافك.
+                    </p>
+
+                </div>
+
+
+                <div class="features-grid">
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>تعلم حسب أهدافك</h3>
+                        <p>
+                            اختر الدورات التي تناسب اهتماماتك
+                            وخطتك التعليمية.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">⏰</div>
+                        <h3>تعلم في أي وقت</h3>
+                        <p>
+                            يمكنك الوصول إلى المحتوى التعليمي
+                            في الوقت الذي يناسبك.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🏆</div>
+                        <h3>اختبارات وشهادات</h3>
+                        <p>
+                            اختبر معلوماتك وتابع تقدمك
+                            واحصل على شهادات إتمام الدورات.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">👩‍🏫</div>
+                        <h3>مدرسون متخصصون</h3>
+                        <p>
+                            تعلم من خلال محتوى منظم
+                            يقدمه مدرسون متخصصون.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- من نحن -->
+        <section class="about-section section-padding" id="about">
+
+            <div class="container about-content">
+
+                <div>
+                    <span class="section-label">من نحن</span>
+
+                    <h2>المعرفة بداية كل نجاح</h2>
+
+                    <p>
+                        EduZone منصة تعليمية إلكترونية تهدف
+                        إلى توفير تجربة تعلم سهلة ومنظمة،
+                        وتساعد الطلاب على اكتساب المعرفة
+                        وتطوير المهارات في مختلف المجالات.
+                    </p>
+
+                    <a href="register.html" class="primary-btn">
+                        انضم إلى مجتمعنا
+                    </a>
+                </div>
+
+                <div class="about-symbol">
+                    🎓
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- آراء الطلاب -->
+        <section class="testimonials-section section-padding">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">آراء المتعلمين</span>
+
+                    <h2>ماذا يقول طلابنا؟</h2>
+
+                </div>
+
+                <div class="testimonials-grid">
+
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>
+                            تجربة تعليمية جميلة، ساعدتني
+                            على تنظيم تعلمي وتطوير مهاراتي.
+                        </p>
+                        <strong>طالبة في المنصة</strong>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>
+                            أعجبني تنوع المجالات وسهولة
+                            الوصول إلى الدورات.
+                        </p>
+                        <strong>طالب في المنصة</strong>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>
+                            منصة منظمة وتجربة تساعد
+                            على الاستمرار في التعلم.
+                        </p>
+                        <strong>متعلم في المنصة</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- الدعوة للتسجيل -->
+        <section class="join-section">
+
+            <div class="container join-content">
+
+                <h2>مستقبلك يبدأ بخطوة</h2>
+
+                <p>
+                    انضم إلى EduZone وابدأ رحلتك التعليمية اليوم.
+                </p>
+
+                <a href="register.html" class="join-btn">
+                    أنشئ حسابك الآن
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- تذييل الموقع -->
+    <footer class="footer" id="contact">
+
+        <div class="container footer-content">
+
+            <div>
+                <h2>Edu<span>Zone</span></h2>
+
+                <p>
+                    منصة تعليمية إلكترونية
+                    نحو مستقبل أفضل.
+                </p>
+            </div>
+
+            <div>
+                <h3>روابط سريعة</h3>
+                <a href="#home">الرئيسية</a>
+                <a href="#courses">الدورات</a>
+                <a href="#features">مميزاتنا</a>
+            </div>
+
+            <div>
+                <h3>حسابك</h3>
+                <a href="login.html">تسجيل الدخول</a>
+                <a href="register.html">إنشاء حساب</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            جميع الحقوق محفوظة © <span id="currentYear"></span> EduZone
+        </div>
+
+    </footer>
+
+
+    <!-- رسائل التفاعل -->
+    <div class="toast" id="toast" role="status"></div>
+
+
+    <script src="../js/main.js"></script>
+
 </body>
 </html>
